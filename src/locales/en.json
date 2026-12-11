@@ -1,0 +1,455 @@
+{
+  "siteTitle": "PrescripMate: e-prescription and clinic software for Bangladesh",
+  "ui": {
+    "skip": "Skip to content",
+    "menu": "Menu",
+    "homeAria": "PrescripMate home",
+    "mainNav": "Main",
+    "explore": "Explore",
+    "getGoing": "Get going",
+    "signIn": "Sign in or register",
+    "footerTagline": "Write a safe, clear prescription in under 60 seconds. E-prescription and clinic software built for Bangladesh.",
+    "rights": "All rights reserved.",
+    "switchTo": "বাংলা",
+    "switchAria": "বাংলায় দেখুন (Switch to Bangla)",
+    "themeToDark": "Switch to dark mode",
+    "themeToLight": "Switch to light mode",
+    "available": "Available",
+    "soon": "Soon",
+    "popular": "Popular",
+    "ctaLabel": "Start prescribing free",
+    "ctaShort": "Get started",
+    "talk": "Talk to us",
+    "seeAllFeatures": "See all features",
+    "viewAll": "View all features →",
+    "seePricing": "See pricing",
+    "email": "Email"
+  },
+  "nav": [
+    {
+      "path": "/features",
+      "label": "Features"
+    },
+    {
+      "path": "/pricing",
+      "label": "Pricing"
+    },
+    {
+      "path": "/contact",
+      "label": "Contact"
+    }
+  ],
+  "meta": {
+    "home": {
+      "title": "PrescripMate: e-prescription and clinic software for Bangladesh",
+      "description": "PrescripMate is the e-prescription and clinic platform built for Bangladesh: fast prescribing, front desk and queue, patient records, Bangla patient copies and QR-verified prescriptions."
+    },
+    "features": {
+      "title": "Features",
+      "description": "Prescription builder, front desk and queue, patient records, patient sharing and clinic administration, all in one app."
+    },
+    "pricing": {
+      "title": "Pricing",
+      "description": "Start free as a solo doctor. Plans for solo doctors, clinics and hospital groups, with add-ons as you grow."
+    },
+    "contact": {
+      "title": "Contact",
+      "description": "Talk to the PrescripMate team about plans, a demo or onboarding your clinic."
+    }
+  },
+  "mock": {
+    "doctor": "Dr. Sample Name",
+    "allergy": "⚠ Allergy: Penicillin",
+    "signed": "✓ Signed & verified",
+    "followUp": "রিপোর্ট সহ আসবেন"
+  },
+  "home": {
+    "badge": "Built for doctors and clinics in Bangladesh",
+    "h1Before": "Prescribe in ",
+    "h1Accent": "under 60 seconds.",
+    "h1After": " Safely. Clearly.",
+    "lead": "PrescripMate takes you from the front desk to a signed, QR-verified prescription the patient can read in Bangla. No more lost slips or unreadable handwriting.",
+    "freeNote": "Free to start. Works in your browser on laptop, tablet or phone.",
+    "highlights": [
+      {
+        "title": "Under 60 seconds",
+        "body": "Keyboard-first builder, templates and smart defaults."
+      },
+      {
+        "title": "Bangla-first for patients",
+        "body": "Bangla instructions and numerals on the patient copy."
+      },
+      {
+        "title": "Safe by design",
+        "body": "Encrypted patient data, role-based access and a full audit trail."
+      },
+      {
+        "title": "Built for Bangladesh",
+        "body": "BDT, DD/MM/YYYY dates and Bangladesh phone numbers throughout."
+      }
+    ],
+    "howTitle": "One flow, from the door to the pharmacy",
+    "steps": [
+      {
+        "title": "Register the patient",
+        "body": "Type the phone number. Family members on that number appear, pick one or add a new patient."
+      },
+      {
+        "title": "Write the prescription",
+        "body": "Vitals are already there. Add medicines with templates and shortcuts, with safety alerts as you go."
+      },
+      {
+        "title": "Sign and send",
+        "body": "Sign to lock it, print on your letterhead, or send to WhatsApp with a QR anyone can verify."
+      }
+    ],
+    "spotlightTitle": "Everything a clinic needs",
+    "whoTitle": "Made for everyone in the chamber",
+    "who": [
+      {
+        "title": "Doctors",
+        "body": "Speed, a professional print, and the patient history at a glance."
+      },
+      {
+        "title": "Front desk and nurses",
+        "body": "Serials, fees, vitals and the queue in one place."
+      },
+      {
+        "title": "Clinics and hospital groups",
+        "body": "Branches, letterheads, formulary, reports and an audit trail."
+      },
+      {
+        "title": "Patients",
+        "body": "Prescriptions on WhatsApp, in Bangla, verified by QR."
+      }
+    ],
+    "ctaTitle": "Ready to try PrescripMate?",
+    "ctaBody": "Start on the free plan today. Four plans from solo doctors to hospital groups, with pricing that grows with you."
+  },
+  "features": {
+    "title": "Features",
+    "intro": "Everything below is built into the PrescripMate app. Items marked Soon are on the roadmap.",
+    "groupsAria": "Feature groups",
+    "ctaText": "See it in your own chamber.",
+    "groups": [
+      {
+        "id": "prescribe",
+        "title": "Prescription builder",
+        "blurb": "As fast as handwriting, as clear as print. Three layouts so each doctor works their way.",
+        "items": [
+          {
+            "title": "Classic, Paper split and Focus layouts",
+            "body": "Pick the builder that fits you. What you see is what prints, with a live preview on hover.",
+            "status": "live"
+          },
+          {
+            "title": "Medicines with Bangla dosing",
+            "body": "Search by generic or brand, dose patterns like 1+0+1, meal timing and duration. Prints as ১+০+১ — খাবারের পরে — ৭ দিন.",
+            "status": "live"
+          },
+          {
+            "title": "Templates, favourites, repeat last",
+            "body": "Apply a protocol in one click, reuse your own defaults, or clone the last prescription and edit.",
+            "status": "live"
+          },
+          {
+            "title": "Autosave drafts",
+            "body": "Every change is saved as you type, so a refresh or a bad connection never loses the prescription.",
+            "status": "live"
+          },
+          {
+            "title": "Safety alerts",
+            "body": "Allergy conflicts and duplicate therapy are flagged before you sign. The doctor always decides.",
+            "status": "live"
+          },
+          {
+            "title": "Sign, amend, cancel",
+            "body": "Signed prescriptions are immutable. Amend with a reason and the old version is marked superseded.",
+            "status": "live"
+          },
+          {
+            "title": "Drug interaction checks",
+            "body": "Interaction severity, pregnancy and dose warnings from a licensed dataset.",
+            "status": "soon"
+          }
+        ]
+      },
+      {
+        "id": "frontdesk",
+        "title": "Front desk and queue",
+        "blurb": "Bring order to the serial chaos, from the first phone number to the money receipt.",
+        "items": [
+          {
+            "title": "Phone-first registration",
+            "body": "Type a number, see the family members on it, pick or add. Patient ID is generated for you.",
+            "status": "live"
+          },
+          {
+            "title": "Appointment queue board",
+            "body": "Waiting, vitals done, with doctor, done. The doctor sees the next patient with vitals already filled in.",
+            "status": "live"
+          },
+          {
+            "title": "Fees and money receipts",
+            "body": "New, follow-up and report-review fees, free follow-up window, discounts, and a printable receipt.",
+            "status": "live"
+          },
+          {
+            "title": "Appointments and schedules",
+            "body": "Doctor chambers, slot or serial mode, leave and emergency day cancellation.",
+            "status": "live"
+          },
+          {
+            "title": "Waiting-room TV display",
+            "body": "A big-screen \"now serving\" board that shows appointment numbers only, never patient details.",
+            "status": "live"
+          },
+          {
+            "title": "Cash handover",
+            "body": "Reconcile the day's collection by method and print a handover slip.",
+            "status": "live"
+          }
+        ]
+      },
+      {
+        "id": "records",
+        "title": "Patient records",
+        "blurb": "Everything about a patient on one page, on any device.",
+        "items": [
+          {
+            "title": "Visit timeline",
+            "body": "Prescriptions, investigations, reports and certificates in order.",
+            "status": "live"
+          },
+          {
+            "title": "Vitals and trend charts",
+            "body": "BP, pulse, temperature, SpO₂, weight and BMI recorded by the nurse and charted over time.",
+            "status": "live"
+          },
+          {
+            "title": "Allergies and conditions",
+            "body": "Shown at the top of every prescription so nothing is missed.",
+            "status": "live"
+          },
+          {
+            "title": "Attachments and consent",
+            "body": "Upload old prescriptions and reports, and record patient consent.",
+            "status": "live"
+          },
+          {
+            "title": "Lab results inbox",
+            "body": "Results flow back to the doctor with abnormal values flagged, ready to mark reviewed.",
+            "status": "live"
+          },
+          {
+            "title": "Chronic disease registers",
+            "body": "Diabetes, hypertension and CKD follow-ups with recall lists.",
+            "status": "soon"
+          }
+        ]
+      },
+      {
+        "id": "patients",
+        "title": "For your patients",
+        "blurb": "Patients keep their prescriptions, understand them and can check them.",
+        "items": [
+          {
+            "title": "WhatsApp sharing",
+            "body": "Send the signed prescription to the patient's phone with a secure link.",
+            "status": "live"
+          },
+          {
+            "title": "QR verification",
+            "body": "Every signed prescription carries a QR code. Scan it to confirm it is genuine and current.",
+            "status": "live"
+          },
+          {
+            "title": "Patient portal in Bangla",
+            "body": "Patients link their phone and see all their prescriptions in Bangla or English.",
+            "status": "live"
+          },
+          {
+            "title": "Public online booking",
+            "body": "A booking page for your clinic that patients can use without an account.",
+            "status": "live"
+          },
+          {
+            "title": "Pictogram instructions",
+            "body": "Morning, noon and night icons with meal icons for low-literacy patients.",
+            "status": "soon"
+          },
+          {
+            "title": "WhatsApp Business automation",
+            "body": "Automatic delivery, appointment and follow-up reminders.",
+            "status": "soon"
+          }
+        ]
+      },
+      {
+        "id": "clinic",
+        "title": "Clinic and group control",
+        "blurb": "One place to run branches, doctors, letterheads and reports.",
+        "items": [
+          {
+            "title": "Multi-branch, multi-doctor",
+            "body": "Branches, users and roles with the right permissions for each person.",
+            "status": "live"
+          },
+          {
+            "title": "Letterhead studio",
+            "body": "A4, A5 and Letter, header, footer, watermark, and a pre-printed pad mode that prints the body only.",
+            "status": "live"
+          },
+          {
+            "title": "Formulary and test price list",
+            "body": "Your preferred brands and your investigation prices, per branch.",
+            "status": "live"
+          },
+          {
+            "title": "Reports and CSV export",
+            "body": "Prescriptions, visits, waiting time, no-shows and daily collection by payment method.",
+            "status": "live"
+          },
+          {
+            "title": "Audit log",
+            "body": "Every sensitive action is recorded in a tamper-evident log you can verify and export.",
+            "status": "live"
+          },
+          {
+            "title": "Rx to in-house investigation orders",
+            "body": "Tests ordered flow to your diagnostic counter so patients are billed in-house.",
+            "status": "soon"
+          },
+          {
+            "title": "AI assistance",
+            "body": "Suggestions that learn your prescribing habits, plus voice dictation in Bangla and English. Advisory only.",
+            "status": "soon"
+          }
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "title": "Simple plans that grow with you",
+    "intro": "Start free. Talk to us when you need more doctors, branches or integrations.",
+    "plans": [
+      {
+        "name": "Solo Free",
+        "who": "Independent doctor getting started",
+        "price": "৳ 0",
+        "note": "Up to 300 prescriptions",
+        "features": [
+          "Prescription builder",
+          "Click-to-chat WhatsApp sharing",
+          "QR-verified prescriptions",
+          "1 assistant"
+        ],
+        "action": "start"
+      },
+      {
+        "name": "Solo Pro",
+        "who": "Busy independent doctor",
+        "price": "Contact us",
+        "note": "Monthly or yearly",
+        "features": [
+          "Unlimited prescriptions",
+          "Unlimited assistants",
+          "Templates, favourites and reports",
+          "Priority support"
+        ],
+        "highlight": true,
+        "action": "talk"
+      },
+      {
+        "name": "Clinic",
+        "who": "Single-site clinic",
+        "price": "Contact us",
+        "note": "Per doctor seat plus branch fee",
+        "features": [
+          "Front desk, queue and appointments",
+          "Fees, receipts and cash handover",
+          "Letterhead studio and formulary",
+          "Reports and audit log"
+        ],
+        "action": "talk"
+      },
+      {
+        "name": "Enterprise",
+        "who": "Hospital and diagnostic groups",
+        "price": "Custom",
+        "note": "Annual contract",
+        "features": [
+          "Multi-branch administration",
+          "Single sign-on and integrations",
+          "Group-wide letterhead and formulary",
+          "SLA and dedicated support"
+        ],
+        "action": "talk"
+      }
+    ],
+    "addOnsTitle": "Add-ons",
+    "addOnsNote": "Available on any plan, priced by usage.",
+    "addOns": [
+      "WhatsApp API messages",
+      "SMS bundles",
+      "AI credits",
+      "Online appointment",
+      "Partner API",
+      "Telemedicine"
+    ],
+    "faqTitle": "Questions",
+    "faqs": [
+      {
+        "q": "Is there a free plan?",
+        "a": "Yes. Solo Free lets an independent doctor start prescribing at no cost, with up to 300 prescriptions."
+      },
+      {
+        "q": "Do I need special hardware?",
+        "a": "No. PrescripMate runs in the browser on a laptop, tablet or phone. Printing works with any normal printer and with pre-printed pads."
+      },
+      {
+        "q": "Can patients read their prescriptions in Bangla?",
+        "a": "Yes. The patient copy and the patient portal support Bangla, and drug names stay in English capitals so pharmacies read them correctly."
+      },
+      {
+        "q": "How do you protect patient data?",
+        "a": "Patient details are encrypted, access is permission-based, and every sensitive action is written to an audit log."
+      },
+      {
+        "q": "Can I keep my existing letterhead?",
+        "a": "Yes. Design one in the letterhead studio, or use pre-printed pad mode to print only the body inside your margins."
+      },
+      {
+        "q": "Which features are not ready yet?",
+        "a": "AI assistance, drug interaction checks, pictogram instructions, offline mode and WhatsApp Business automation are on the roadmap and marked \"Soon\" on the features page."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Let's talk",
+    "intro": "Questions about plans, a demo for your clinic, or moving a hospital group onto PrescripMate? Send us a message.",
+    "tryTitle": "Just want to try it?",
+    "tryBody": "You don't need to talk to anyone. Start on the free plan.",
+    "form": {
+      "name": "Your name",
+      "org": "Clinic or hospital",
+      "phone": "Phone",
+      "interest": "I am interested in",
+      "options": [
+        "Solo Pro",
+        "Clinic",
+        "Enterprise",
+        "A demo",
+        "Something else"
+      ],
+      "message": "Message",
+      "send": "Send message",
+      "sent": "Your email app should open with the message ready to send. If not, write to",
+      "mailSubject": "PrescripMate enquiry",
+      "mailName": "Name",
+      "mailOrg": "Organisation",
+      "mailPhone": "Phone",
+      "mailInterest": "Interested in"
+    }
+  }
+}
